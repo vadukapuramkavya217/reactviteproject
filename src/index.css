@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #101428;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: Poppins, Arial, Helvetica, sans-serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.section-pad {
+  @apply px-5 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-24;
+}
+
+.container-wide {
+  @apply mx-auto w-full max-w-7xl;
+}
+
+.eyebrow {
+  @apply text-xs font-bold uppercase tracking-[0.2em] text-roadRed;
+}
+
+.section-title {
+  @apply mt-3 text-2xl font-extrabold leading-tight text-ink sm:text-4xl lg:text-5xl;
+}
+
+.section-copy {
+  @apply mt-4 max-w-2xl text-sm leading-7 text-muted sm:text-base;
+}
+
+.btn-primary {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-roadRed px-6 text-sm font-bold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-roadRedDark focus:outline-none focus:ring-4 focus:ring-roadRed/20 sm:min-h-12;
+}
+
+.btn-ghost {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-line bg-white px-6 text-sm font-bold text-ink transition hover:-translate-y-0.5 hover:border-roadRed hover:text-roadRed focus:outline-none focus:ring-4 focus:ring-roadRed/15 sm:min-h-12;
+}
+
+.field {
+  @apply h-12 w-full rounded-md border border-line bg-white px-4 text-sm text-ink outline-none transition placeholder:text-gray-400 focus:border-roadRed focus:ring-4 focus:ring-roadRed/10;
+}
+
+.page-hero {
+  @apply relative bg-gray-50;
+}
+
+.page-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(90deg, rgba(215, 25, 32, 0.07) 1px, transparent 1px),
+    linear-gradient(rgba(16, 20, 40, 0.05) 1px, transparent 1px);
+  background-size: 42px 42px;
+  pointer-events: none;
+}
+
+.page-hero > * {
+  position: relative;
+}
